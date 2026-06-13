@@ -1,6 +1,5 @@
-venv/
 __pycache__/
-*.log
+*.py[cod]
 .env
-*.key
-*.pem
+*.log
+.DS_Store
